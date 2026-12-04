@@ -1,0 +1,14 @@
+{
+  "name": "tu-reunion-a-tareas",
+  "version": "0.1.0",
+  "description": "De la transcripción de tu reunión a un resumen, tareas en CSV y un mensaje de seguimiento, hecho por tu asistente.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/tu-reunion-a-tareas#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/CardanSchool/tu-reunion-a-tareas.git" },
+  "keywords": ["meeting-notes", "action-items", "product-management", "ai-agents", "agents-md", "claude-code", "no-dependencies"],
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}

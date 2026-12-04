@@ -1,0 +1,15 @@
+Ejemplo ficticio: la reunión, el producto y las personas son inventados.
+
+[00:00] Lucía: Vale, empezamos. Hoy toca decidir qué entra en enero de la lista de espera.
+[00:12] Andrés: Pagos ya tiene la integración lista, así que por ahí no hay bloqueo.
+[00:31] Lucía: Perfecto. Entonces la lista de espera entra en el sprint del 11 de enero.
+[00:40] Andrés: Sí, de acuerdo.
+[01:05] Marta: Una cosa: ¿avisamos por email o solo con notificación en la app?
+[01:20] Lucía: Buena pregunta. Lo vemos.
+[01:48] Andrés: Yo preparo el diseño técnico de la lista de espera para el viernes 18.
+[02:10] Marta: Habría que revisar los textos de los avisos, que ahora son muy largos.
+[02:25] Lucía: Sí. Y alguien debería mirar cuántas plazas se pierden ahora mismo, para tener la cifra de partida.
+[02:50] Andrés: Lo de las plazas me preocupa un poco, si el dato de cancelaciones está mal no sabremos si funciona.
+[03:05] Lucía: Marta, ¿te encargas de los textos? Para el 22 estaría bien.
+[03:10] Marta: Hecho.
+[03:30] Lucía: Pues ya está. Gracias a todos.
